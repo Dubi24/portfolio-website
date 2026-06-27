@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ── SEO META TAGS ── -->
+<title>Luke Divine | Web Designer & Developer in Lagos, Nigeria</title>
+<meta name="description" content="Luke Divine is a self-taught web designer and developer based in Lagos, Nigeria. I build fast, beautiful and responsive websites for businesses across Nigeria and beyond.">
+<meta name="keywords" content="web designer Lagos, web developer Nigeria, frontend developer Lagos, React developer Nigeria, Luke Divine, portfolio, responsive websites Nigeria">
+<meta name="author" content="Luke Divine">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://lukedivine.vercel.app">
+
+<!-- ── OPEN GRAPH (WhatsApp, Facebook previews) ── -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lukedivine.vercel.app">
+<meta property="og:title" content="Luke Divine | Web Designer & Developer in Lagos">
+<meta property="og:description" content="I build fast, beautiful and responsive websites for businesses across Nigeria and beyond.">
+<meta property="og:image" content="https://lukedivine.vercel.app/profile.jpg">
+
+<!-- ── TWITTER CARD ── -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Luke Divine | Web Designer & Developer">
+<meta name="twitter:description" content="I build fast, beautiful and responsive websites for businesses across Nigeria and beyond.">
+<meta name="twitter:image" content="https://lukedivine.vercel.app/profile.jpg">
+
+<!-- ── PERFORMANCE ── -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="portfolio-style.css">
+
+<!-- ── STRUCTURED DATA (Google rich results) ── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Luke Divine",
+  "jobTitle": "Web Designer and Developer",
+  "url": "https://lukedivine.vercel.app",
+  "email": "hello@lukedivine.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lagos",
+    "addressCountry": "NG"
+  },
+  "sameAs": [
+    "https://github.com/dubi24",
+    "https://linkedin.com"
+  ]
+}
+</script>
+</head>
+<body>
+
+<div id="curtain"><span>LUKE DIVINE</span></div>
+<div id="cur"></div>
+<div id="cur-r"></div>
+
+<!-- NAV -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <a href="#home" class="nav-logo" aria-label="Luke Divine Home">LD</a>
+  <ul class="nav-links">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+  <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mob-nav" id="mobNav" role="dialog" aria-label="Mobile navigation">
+  <a href="#work"    onclick="closeMob()">Work</a>
+  <a href="#about"   onclick="closeMob()">About</a>
+  <a href="#contact" onclick="closeMob()">Contact</a>
+  <button class="nav-cta mob-hire" onclick="closeMob();document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home" aria-label="Hero section">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+
+    <div class="hero-left">
+      <p class="hero-tag">✦ Web Designer & Developer — Lagos, Nigeria</p>
+      <h1 class="hero-title">
+        <span class="line l1"><span class="li">LUKE</span></span>
+        <span class="line l2"><span class="li">DIVINE</span></span>
+        <span class="line l3"><span class="li">builds digital worlds</span></span>
+      </h1>
+      <p class="hero-desc">I design and build websites that don't just look good — they convert, perform and leave a lasting impression. Based in Lagos, working globally.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn-dark">View My Work</a>
+        <a href="#contact" class="btn-border">Let's Talk</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-photo-wrap">
+        <div class="hero-photo">
+          <img src="profile.jpeg" alt="Luke Divine - Web Designer and Developer based in Lagos Nigeria"
+            onerror="this.parentElement.innerHTML='<div class=\'hero-photo-placeholder\'><span>👨‍💻</span><p>Add photo</p></div>'">
+        </div>
+        <div class="hero-photo-ring" aria-hidden="true"></div>
+      </div>
+      <div class="hero-socials" aria-label="Social links">
+        <a href="https://github.com/dubi24"       target="_blank" rel="noopener" class="hero-social" aria-label="GitHub">GH</a>
+        <a href="https://linkedin.com"            target="_blank" rel="noopener" class="hero-social" aria-label="LinkedIn">in</a>
+        <a href="https://wa.me/2349013031446"     target="_blank" rel="noopener" class="hero-social" aria-label="WhatsApp">WA</a>
+        <a href="mailto:lukedivine77@gmail.com"                     class="hero-social" aria-label="Email">✉</a>
+      </div>
+    </div>
+
+  </div>
+  <div class="scroll-hint" aria-hidden="true">
+    <div class="scroll-line"></div>
+    <span class="scroll-txt">Scroll</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="mi">Web Design <span>✦</span></div>
+    <div class="mi">React Development <span>✦</span></div>
+    <div class="mi">UI / UX Design <span>✦</span></div>
+    <div class="mi">Frontend Dev <span>✦</span></div>
+    <div class="mi">Responsive Design <span>✦</span></div>
+    <div class="mi">3D Experiences <span>✦</span></div>
+    <div class="mi">Web Design <span>✦</span></div>
+    <div class="mi">React Development <span>✦</span></div>
+    <div class="mi">UI / UX Design <span>✦</span></div>
+    <div class="mi">Frontend Dev <span>✦</span></div>
+    <div class="mi">Responsive Design <span>✦</span></div>
+    <div class="mi">3D Experiences <span>✦</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about" aria-label="About Luke Divine">
+  <div class="about-wrap">
+    <div class="about-left reveal">
+      <p class="sec-label">About Me</p>
+      <h2 class="about-title">I build things<br>that <span>matter</span></h2>
+      <p class="about-body">I'm Luke Divine, a self-taught web designer and developer based in Lagos, Nigeria. I specialise in building beautiful, fast and fully responsive websites that solve real problems for real businesses.</p>
+      <p class="about-body">From corporate oil & gas sites to fintech dashboards to school websites — I bring the same care and attention to every project. I believe great design is invisible — it just works.</p>
+      <div class="skills-wrap" aria-label="Skills">
+        <div class="skill-pill">HTML & CSS</div>
+        <div class="skill-pill">JavaScript</div>
+        <div class="skill-pill">React.js</div>
+        <div class="skill-pill">Responsive Design</div>
+        <div class="skill-pill">UI / UX</div>
+        <div class="skill-pill">Three.js</div>
+        <div class="skill-pill">Git & GitHub</div>
+        <div class="skill-pill">Vercel / Netlify</div>
+      </div>
+    </div>
+    <div class="about-right reveal">
+      <div class="stats-grid">
+        <div class="stat-box"><div class="stat-num" data-target="5">0</div><div class="stat-label">Projects Delivered</div></div>
+        <div class="stat-box"><div class="stat-num" data-target="5">0</div><div class="stat-label">Live Websites</div></div>
+        <div class="stat-box"><div class="stat-num" data-target="100">0</div><div class="stat-label">% Responsive</div></div>
+        <div class="stat-box"><div class="stat-num" data-target="2">0</div><div class="stat-label">Years Building</div></div>
+      </div>
+      <a href="#contact" class="btn-dark" style="margin-top:2rem;">Work With Me →</a>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- WORK -->
+<section class="section" id="work" aria-label="Portfolio projects">
+  <p class="sec-label">Selected Projects</p>
+  <h2 class="sec-title">Work that <em>speaks</em></h2>
+  <div class="projects-grid">
+
+    <article class="proj-card">
+      <div class="proj-img-wrap">
+        <img src="nairaflow.png" alt="NairaFlow Finance Dashboard - React fintech app" class="proj-img" loading="lazy" width="800" height="450">
+        <div class="proj-img-overlay">
+          <a href="https://nairaflow-omega.vercel.app" target="_blank" rel="noopener" class="proj-view-btn">View Live →</a>
+        </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-meta">
+          <span class="proj-num">01</span>
+          <div class="proj-tags"><span class="proj-tag">React</span><span class="proj-tag">Fintech</span><span class="proj-tag">Dashboard</span></div>
+        </div>
+        <h3 class="proj-name">NairaFlow</h3>
+        <p class="proj-desc">A full-featured finance dashboard with real-time charts, transaction management, multi-page navigation and full responsiveness.</p>
+        <div class="proj-footer"><a href="https://nairaflow-omega.vercel.app" target="_blank" rel="noopener" class="proj-link">Live Site →</a></div>
+      </div>
+    </article>
+
+    <article class="proj-card">
+      <div class="proj-img-wrap">
+        <img src="grillz.png" alt="GRILLZ Fast Food Website with animations" class="proj-img" loading="lazy" width="800" height="450">
+        <div class="proj-img-overlay">
+          <a href="https://dubi24.github.io/Grillz/" target="_blank" rel="noopener" class="proj-view-btn">View Live →</a>
+        </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-meta">
+          <span class="proj-num">02</span>
+          <div class="proj-tags"><span class="proj-tag">HTML/CSS</span><span class="proj-tag">JavaScript</span><span class="proj-tag">Animation</span></div>
+        </div>
+        <h3 class="proj-name">GRILLZ</h3>
+        <p class="proj-desc">A fully animated fast food website with floating food imagery, custom cursor and a functional cart system.</p>
+        <div class="proj-footer"><a href="https://dubi24.github.io/Grillz/" target="_blank" rel="noopener" class="proj-link">Live Site →</a></div>
+      </div>
+    </article>
+
+    <article class="proj-card">
+      <div class="proj-img-wrap">
+        <img src="pinnacle.png" alt="Pinnacle Oil and Gas corporate website Nigeria" class="proj-img" loading="lazy" width="800" height="450">
+        <div class="proj-img-overlay">
+          <a href="https://dubi24.github.io/pinnacle-portfolio/" target="_blank" rel="noopener" class="proj-view-btn">View Live →</a>
+        </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-meta">
+          <span class="proj-num">03</span>
+          <div class="proj-tags"><span class="proj-tag">HTML/CSS</span><span class="proj-tag">Corporate</span><span class="proj-tag">Oil & Gas</span></div>
+        </div>
+        <h3 class="proj-name">Pinnacle Oil & Gas</h3>
+        <p class="proj-desc">A professional corporate website for Pinnacle Oil & Gas Limited with station locations across Nigeria.</p>
+        <div class="proj-footer"><a href="https://dubi24.github.io/pinnacle-portfolio/" target="_blank" rel="noopener" class="proj-link">Live Site →</a></div>
+      </div>
+    </article>
+
+    <article class="proj-card">
+      <div class="proj-img-wrap">
+        <img src="angel-seed.png" alt="Angel Seed Nursery and Primary School website Lagos" class="proj-img" loading="lazy" width="800" height="450">
+        <div class="proj-img-overlay">
+          <a href="https://dubi24.github.io/Angel-seed/" target="_blank" rel="noopener" class="proj-view-btn">View Live →</a>
+        </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-meta">
+          <span class="proj-num">04</span>
+          <div class="proj-tags"><span class="proj-tag">HTML/CSS</span><span class="proj-tag">Education</span><span class="proj-tag">Lagos</span></div>
+        </div>
+        <h3 class="proj-name">Angel Seed School</h3>
+        <p class="proj-desc">A full school website for Angel Seed Nursery & Primary School, Ojo Lagos — built mobile-first with real client photos.</p>
+        <div class="proj-footer"><a href="https://dubi24.github.io/Angel-seed/" target="_blank" rel="noopener" class="proj-link">Live Site →</a></div>
+      </div>
+    </article>
+
+    <article class="proj-card proj-card-wide">
+      <div class="proj-img-wrap">
+        <img src="dubi-studios.png" alt="Dubi Studios creative agency portfolio website" class="proj-img" loading="lazy" width="800" height="450">
+        <div class="proj-img-overlay">
+          <a href="https://dubi24.github.io/Dubi-studio/" target="_blank" rel="noopener" class="proj-view-btn">View Live →</a>
+        </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-meta">
+          <span class="proj-num">05</span>
+          <div class="proj-tags"><span class="proj-tag">HTML/CSS</span><span class="proj-tag">Creative</span><span class="proj-tag">Animation</span></div>
+        </div>
+        <h3 class="proj-name">Dubi Studios</h3>
+        <p class="proj-desc">A creative studio portfolio with animated typography, glowing orbs, scroll-triggered reveals and counter animations.</p>
+        <div class="proj-footer"><a href="https://dubi24.github.io/Dubi-studio/" target="_blank" rel="noopener" class="proj-link">Live Site →</a></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact" aria-label="Contact Luke Divine">
+  <div class="contact-wrap">
+    <div class="contact-left reveal">
+      <p class="sec-label">Get In Touch</p>
+      <h2 class="contact-title">Let's build<br>something<br><span>great</span></h2>
+      <p class="contact-body">Have a project in mind? I'd love to hear about it. Send me a message and let's create something amazing together.</p>
+      <div class="contact-links">
+        <a href="mailto:lukedivine77@gmail.com"           class="contact-link"><span>✉</span>lukedivine77@gmail.com</a>
+        <a href="https://github.com/dubi24" target="_blank" rel="noopener" class="contact-link"><span>◈</span>github.com/dubi24</a>
+        <a href="https://linkedin.com"      target="_blank" rel="noopener" class="contact-link"><span>in</span>LinkedIn</a>
+        <a href="https://wa.me/2349013031446" target="_blank" rel="noopener" class="contact-link"><span>◎</span>WhatsApp</a>
+      </div>
+    </div>
+    <div class="contact-right reveal">
+      <div id="formWrap">
+        <div class="contact-form">
+          <div class="form-row">
+            <input class="form-input" type="text"  placeholder="Your Name"     id="cName"    autocomplete="name">
+            <input class="form-input" type="email" placeholder="Email Address" id="cEmail"   autocomplete="email">
+          </div>
+          <input    class="form-input" type="text"    placeholder="Subject"              id="cSubject">
+          <textarea class="form-input form-textarea"  placeholder="Tell me about your project..." id="cMsg"></textarea>
+          <button   class="btn-dark form-btn" onclick="sendMsg()">Send Message →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">LD</div>
+  <p class="footer-copy">© 2026 Luke Divine. Built with passion in Lagos 🇳🇬</p>
+  <a href="#home" class="footer-back">Back to top ↑</a>
+</footer>
+
+<!-- Three.js loaded async for performance -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="portfolio-script.js" defer></script>
+</body>
+</html>
